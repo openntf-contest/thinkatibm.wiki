@@ -1,5 +1,5 @@
-## Die Challenge
-[Readme](https://github.com/openntf-contest/thinkatibm/blob/master/README.md)
+## Think at IBM – Die Domino Developer Challenge
+Infos zum Projekt: [Readme](https://github.com/openntf-contest/thinkatibm/blob/master/README.md)
 
 ## Verzeichnis
 * [Mit Domino Designer und der Quellcodeverwaltung starten](https://github.com/openntf-contest/thinkatibm/wiki/Mit-Domino-Designer-und-der-Quellcodeverwaltung-starten)
