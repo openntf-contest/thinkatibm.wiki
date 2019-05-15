@@ -1,4 +1,4 @@
-## Think at IBM – Die Domino Developer Challenge
+# Think at IBM – Die Domino Developer Challenge
 Infos zum Projekt: [Readme](https://github.com/openntf-contest/thinkatibm/blob/master/README.md)
 
 ## Verzeichnis
